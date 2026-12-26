@@ -1,0 +1,109 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="bar-grad-1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="bar-grad-2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.7" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg-grad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Ambient Animated Orbs (Background Layer) -->
+  <circle cx="150" cy="80" r="140" fill="#38BDF8" fill-opacity="0.08">
+    <animate attributeName="cx" values="150;190;150" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="80;110;80" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1020" cy="240" r="160" fill="#818CF8" fill-opacity="0.1">
+    <animate attributeName="cx" values="1020;980;1020" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="240;200;240" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Dynamic Right-Side Ledger / Cashflow Card (Non-overlapping with left text) -->
+  <g transform="translate(830, 48)">
+    <rect width="320" height="224" rx="14" fill="#0F172A" fill-opacity="0.85" stroke="#334155" stroke-width="1.5"/>
+    <text x="20" y="32" fill="#94A3B8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" letter-spacing="0.06em">SOLO CASHFLOW &amp; TAX LEDGER</text>
+    <circle cx="292" cy="27" r="5" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated Bar Chart -->
+    <g transform="translate(24, 64)">
+      <rect x="0" y="50" width="28" height="60" rx="5" fill="url(#bar-grad-2)">
+        <animate attributeName="height" values="60;78;60" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="50;32;50" dur="4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="44" y="35" width="28" height="75" rx="5" fill="url(#bar-grad-1)">
+        <animate attributeName="height" values="75;90;75" dur="4.5s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="35;20;35" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="88" y="25" width="28" height="85" rx="5" fill="url(#bar-grad-2)">
+        <animate attributeName="height" values="85;68;85" dur="5s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="25;42;25" dur="5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="132" y="15" width="28" height="95" rx="5" fill="url(#bar-grad-1)">
+        <animate attributeName="height" values="95;105;95" dur="3.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="15;5;15" dur="3.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="176" y="40" width="28" height="70" rx="5" fill="url(#bar-grad-2)">
+        <animate attributeName="height" values="70;86;70" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="40;24;40" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="220" y="10" width="28" height="100" rx="5" fill="url(#bar-grad-1)">
+        <animate attributeName="height" values="100;82;100" dur="4.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="10;28;10" dur="4.8s" repeatCount="indefinite"/>
+      </rect>
+      <line x1="0" y1="112" x2="272" y2="112" stroke="#334155" stroke-width="1"/>
+    </g>
+
+    <!-- Bottom Mini Stats -->
+    <text x="24" y="204" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600">Net Margin: 74%</text>
+    <text x="175" y="204" fill="#34D399" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600">Tax Ready ✓</text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Protected Left Zone) -->
+  <g transform="translate(56, 74)">
+    <rect x="0" y="0" width="168" height="28" rx="14" fill="#38BDF8" fill-opacity="0.15" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="16" y="18" fill="#38BDF8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="700" letter-spacing="0.05em">CURATED ECOSYSTEM</text>
+
+    <text x="0" y="72" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.02em">
+      Awesome Freelancer &amp;
+    </text>
+    <text x="0" y="118" fill="url(#accent-grad)" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.02em">
+      Self-Employed Accounting
+    </text>
+
+    <text x="0" y="154" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="400">
+      Solo Bookkeeping • Client Invoicing • Time &amp; Mileage • Tax Estimation
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 178)">
+      <rect x="0" y="0" width="128" height="28" rx="6" fill="#1E293B" stroke="#475569"/>
+      <text x="14" y="18" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600">📊 SaaS &amp; Pricing</text>
+
+      <rect x="140" y="0" width="154" height="28" rx="6" fill="#1E293B" stroke="#475569"/>
+      <text x="154" y="18" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600">🔓 Open-Source Repos</text>
+
+      <rect x="306" y="0" width="140" height="28" rx="6" fill="#1E293B" stroke="#475569"/>
+      <text x="320" y="18" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600">🧾 Tax &amp; Receipts</text>
+    </g>
+  </g>
+</svg>
