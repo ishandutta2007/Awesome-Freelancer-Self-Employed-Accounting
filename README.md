@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Intuit QuickBooks Solopreneur (formerly QuickBooks Self-Employed)](https://intuit.com)**  
-
-  Cloud bookkeeping and tax estimation platform built for freelancers featuring automatic business/personal expense separation, GPS mileage tracking, invoicing, and Schedule C / quarterly tax estimates.
-
-
-
-- **[FreshBooks](https://freshbooks.com)**  
-
-  Intuitive cloud accounting software tailored for freelancers and service professionals uniting branded invoicing, automated payment reminders, time tracking, project retainers, and expense receipts.
-
-
-
-- **[Wave Accounting](https://waveapps.com)**  
-
-  Accessible cloud accounting, invoicing, and receipt-scanning platform designed for solo entrepreneurs, freelancers, and micro-businesses with double-entry bookkeeping and online payment links.
-
-
-
-- **[Hurdlr](https://hurdlr.com)**  
-
-  Automated mileage tracking, expense categorization, income stream logging, and real-time tax calculation app built for gig workers, realtors, and independent contractors.
-
-
-
-- **[Bonsai (Hello Bonsai)](https://hellobonsai.com)**  
-
-  All-in-one freelance business suite uniting proposals, legally vetted contracts, client CRM, time tracking, automated invoicing, and lightweight bookkeeping in one workspace.
-
-
-
-- **[HoneyBook](https://honeybook.com)**  
-
-  Clientflow management platform built for independent service providers combining interactive proposals, contracts, scheduling, automated invoices, and payment collection.
-
-
-
-- **[Keeper Tax](https://keepertax.com)**  
-
-  AI-assisted tax write-off discovery and filing app scanning bank/card feeds to flag deductible business expenses and streamline freelance tax preparation.
-
-
-
-- **[Solo (Solo Ledger / Tax)](https://solo.co)**  
-
-  Mobile-first expense tracking, invoicing, and tax compliance app helping sole traders and freelancers automate bookkeeping, tax deductions, and real-time tax liability estimates.
-
-
-
-- **[Stride](https://stridehealth.com)**  
-
-  Free-to-start mileage, expense, and tax-deduction tracker tailored for independent contractors, rideshare/delivery drivers, and gig economy workers.
-
-
-
-- **[Lili](https://lili.co)**  
-
-  All-in-one business banking and accounting platform built specifically for freelancers featuring automatic tax-bucket savings, expense categorization, invoicing, and pre-filled tax reports.
+| Product | Description | Starting Paid Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Intuit QuickBooks Solopreneur](https://intuit.com)** | Cloud bookkeeping and tax estimation platform built for freelancers featuring automatic business/personal expense separation, GPS mileage tracking, invoicing, and Schedule C / quarterly tax estimates. | $20/mo (Lite / Solopreneur) | $0/mo permanent Free plan: 2 invoices/mo, 2 receipt uploads/mo, 5 tracked mileage trips/mo, 1 bank connection, 1 contractor, 1 user | ~$75B–$85B market cap ($21.45B FY26 revenue) |
+| **[HoneyBook](https://honeybook.com)** | Clientflow management platform built for independent service providers combining interactive proposals, contracts, scheduling, automated invoices, and payment collection. | $29/mo (Starter, billed annually) or $36/mo monthly | 7-day free trial (full access to platform features; no permanent free tier) | $2.4B valuation ($140M ARR) |
+| **[FreshBooks](https://freshbooks.com)** | Intuitive cloud accounting software tailored for freelancers and service professionals uniting branded invoicing, automated payment reminders, time tracking, project retainers, and expense receipts. | $23/mo (Lite, or ~$20.70/mo billed annually) | 30-day free trial (full access, no credit card required; no permanent free tier) | >$1B valuation (~$55M–$80M est. annual revenue) |
+| **[Wave Accounting](https://waveapps.com)** | Accessible cloud accounting, invoicing, and receipt-scanning platform designed for solo entrepreneurs, freelancers, and micro-businesses with double-entry bookkeeping and online payment links. | $19/mo (Pro, or $190/yr) | $0/mo permanent Starter plan: unlimited invoicing/bookkeeping/reports, but no auto bank feeds, auto payment reminders, or multi-currency | Acquired by H&R Block for ~$317M USD (CA$405M) |
+| **[Lili](https://lili.co)** | All-in-one business banking and accounting platform built specifically for freelancers featuring automatic tax-bucket savings, expense categorization, invoicing, and pre-filled tax reports. | $15/mo (Lili Pro, or $144/yr) | $0/mo permanent Core plan: $0 min deposit, basic business checking & debit card; no automated bookkeeping, invoicing, or pre-filled tax forms | ~$134M–$188M est. valuation (~$8M–$27M est. ARR) |
+| **[Bonsai (Hello Bonsai)](https://hellobonsai.com)** | All-in-one freelance business suite uniting proposals, legally vetted contracts, client CRM, time tracking, automated invoicing, and lightweight bookkeeping in one workspace. | $9/user/mo (Basic, billed annually) or $15/user/mo monthly | 7-day free trial (access to Premium trial workspace; no permanent free tier) | Acquired by Zoom (~$134M–$188M est. valuation; ~$27M est. ARR) |
+| **[Stride](https://stridehealth.com)** | Free-to-start mileage, expense, and tax-deduction tracker tailored for independent contractors, rideshare/delivery drivers, and gig economy workers. | $0/mo (commission-based; earns carrier/broker fees on insurance enrollments) | $0/mo permanent free plan for individuals (unlimited mileage/expense tracking and benefits marketplace access) | ~$20M–$30M est. annual revenue ($102M VC raised; acquired by Integrity) |
+| **[Solo (Solo Ledger / Tax)](https://solo.co)** | Mobile-first expense tracking, invoicing, and tax compliance app helping sole traders and freelancers automate bookkeeping, tax deductions, and real-time tax liability estimates. | NZ$17/mo (Solo NZ) / flat-rate Pro tier (Solo-Tax) | Free tier capped at 20 ledger entries and 1 lifetime statement import (Solo-Tax), or limited free trial | ~$26M est. valuation (~$3.4M est. ARR for WorkSolo) |
+| **[Keeper Tax](https://keepertax.com)** | AI-assisted tax write-off discovery and filing app scanning bank/card feeds to flag deductible business expenses and streamline freelance tax preparation. | $20/mo (Only Deductions) or $199/yr (Standard with tax filing) | 14-day free trial (sync accounts & test return review; cannot export deductions or e-file with IRS) | $16.6M VC funding raised (1M+ users; private valuation undisclosed) |
+| **[Hurdlr](https://hurdlr.com)** | Automated mileage tracking, expense categorization, income stream logging, and real-time tax calculation app built for gig workers, realtors, and independent contractors. | $9.99/mo (Premium, or $100/yr) | $0/mo permanent Free plan: unlimited semi-auto mileage, manual income/expense tracking, basic tax estimates; no auto bank feeds or double-entry bookkeeping | Private / bootstrapped-backed (millions of users; revenue/valuation undisclosed) |
 
 
 
